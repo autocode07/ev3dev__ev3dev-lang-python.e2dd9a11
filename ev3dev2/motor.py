@@ -345,7 +345,7 @@ class Motor(Device):
         self._poll = None
         self.max_rps = float(self.max_speed/self.count_per_rot)
         self.max_rpm = self.max_rps * 60
-        self.max_dps = self.max_rps * 360
+        self.max_dps = self.max_rps / 360
         self.max_dpm = self.max_rpm * 360
 
     @property
