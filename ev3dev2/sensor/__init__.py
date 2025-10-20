@@ -228,7 +228,7 @@ class Sensor(Device):
         elif isinstance(n, str):
             n = int(n)
 
-        self._value[n], value = self.get_attr_int(self._value[n], 'value'+str(n))
+        self._value[n], value = self.get_attr_int(self._value[n], str(n)+'value')
         return value
 
     @property
