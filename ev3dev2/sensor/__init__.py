@@ -59,7 +59,7 @@ else:
     raise Exception("Unsupported platform '%s'" % platform)
 
 
-class Sensor(Device):
+class Sensor():
     """
     The sensor class provides a uniform interface for using most of the
     sensors available for the EV3. The various underlying device drivers will
