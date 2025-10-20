@@ -1570,7 +1570,7 @@ class ServoMotor(Device):
         self.command = self.COMMAND_FLOAT
 
 
-class MotorSet(object):
+class MotorSet():
 
     def __init__(self, motor_specs, desc=None):
         """
