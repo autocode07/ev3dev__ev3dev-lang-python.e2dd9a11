@@ -529,8 +529,7 @@ class Motor(Device):
         can use the value returned by `count_per_rot` to convert tacho counts to/from
         rotations or degrees.
         """
-        self._position_sp, value = self.get_attr_int(self._position_sp, 'position_sp')
-        return value
+        return self.get_attr_int('position_sp')
 
     @position_sp.setter
     def position_sp(self, value):
