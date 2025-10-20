@@ -1175,7 +1175,8 @@ class DcMotor(Device):
 
     @command.setter
     def command(self, value):
-        self._command = self.set_attr_string(self._command, 'command', value)
+        """TODO: Implement this function"""
+        pass
 
     @property
     def commands(self):
