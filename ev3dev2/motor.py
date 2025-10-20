@@ -658,8 +658,7 @@ class Motor(Device):
         Also, it determines the motors behavior when a run command completes. See
         `stop_actions` for a list of possible values.
         """
-        self._stop_action, value = self.get_attr_string(self._stop_action, 'stop_action')
-        return value
+        return self._stop_action
 
     @stop_action.setter
     def stop_action(self, value):
